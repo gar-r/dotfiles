@@ -1,0 +1,6 @@
+inherits = "tokyonight"
+
+"comment" = { fg = "#737aa2" }
+"variable.parameter" = { fg = "#ff9e64" }
+"namespace" = { fg = "#e0af68" }
+"markup.link.url" = { fg = "#7aa2f7", modifiers = ["underlined"] }
