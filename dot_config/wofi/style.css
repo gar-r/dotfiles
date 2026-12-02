@@ -1,26 +1,26 @@
 window {
 	margin: 0px;
-	border: 1px solid #89b4fa;
-	background-color: #11111b;
+	border: 1px solid #7aa2f7;
+	background-color: #16161e;
 }
 
 #input {
 	margin: 5px;
 	border: none;
-	color: #cdd6f4;
-	background-color: #313244;
+	color: #c0caf5;
+	background-color: #292e42;
 }
 
 #inner-box {
 	margin: 5px;
 	border: none;
-	background-color: #11111b;
+	background-color: #16161e;
 }
 
 #outer-box {
 	margin: 5px;
 	border: none;
-	background-color: #11111b;
+	background-color: #16161e;
 }
 
 #scroll {
@@ -31,10 +31,10 @@ window {
 #text {
 	margin: 5px;
 	border: none;
-	color: #cdd6f4;
+	color: #c0caf5;
 }
 
 #entry:selected {
-	background-color: #585b70;
+	background-color: #414868;
 }
 
