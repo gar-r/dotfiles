@@ -1,7 +1,7 @@
 require("plugins.mason")
 require("plugins.lsp")
 require("plugins.cmp")
-require("plugins.catppuccin")
+require("plugins.tokyonight")
 require("plugins.neotree")
 require("plugins.telescope")
 require("plugins.treesitter")
