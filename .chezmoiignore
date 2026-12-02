@@ -1,5 +1,6 @@
 README.md
 LICENSE
+docs
 
 {{- if ne .chezmoi.hostname "arch-work" }}
 .config/openconnect
