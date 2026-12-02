@@ -1,0 +1,9 @@
+# Remove Catppuccin targets orphaned by the Tokyo Night migration
+# (chezmoi does not delete targets that were removed from the source).
+.config/kitty/latte.conf
+.config/kitty/frappe.conf
+.config/kitty/macchiato.conf
+.config/kitty/mocha.conf
+.config/helix/themes/catppuccin_mocha.toml
+.config/waybar/colors.css
+.config/nvim/lua/plugins/catppuccin.lua
