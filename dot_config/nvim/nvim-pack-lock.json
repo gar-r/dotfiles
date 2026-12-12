@@ -54,8 +54,8 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "project.nvim": {
-      "rev": "8c6bad7d22eef1b71144b401c9f74ed01526a4fb",
-      "src": "https://github.com/ahmedkhalf/project.nvim"
+      "rev": "2d0bde937c10baff418f27092cdbff9101cae3ac",
+      "src": "https://github.com/DrKJeff16/project.nvim"
     },
     "telescope.nvim": {
       "rev": "1e1bab730218eaf97fce743be3f56e51075928ac",
