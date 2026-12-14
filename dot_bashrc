@@ -52,3 +52,6 @@ alias dropoff="mv $HOME/Downloads/*.torrent /mnt/nas/dropoff"
 alias update="yay -Syu --noconfirm"
 alias hx="helix"
 alias vim="nvim"
+# ssh kitten: automatically copies kitty terminfo to remote hosts (fixes
+# "'xterm-kitty': unknown terminal type"), enables shell integration, etc.
+alias ssh="kitten ssh"
